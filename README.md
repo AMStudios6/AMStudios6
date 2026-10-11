@@ -1,16 +1,20 @@
-# **Hi there, I  am Abdul Muqeet Khan 👋**
-A student doing BSELC
-<!--
-**AMStudios6/AMStudios6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Abdul Muqeet Khan 👋
 
-Here are some ideas to get you started:
+I'm a BSELC student who enjoys building useful things.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm working on
+
+### [OzooNotes](https://amstudios6.github.io/ozoonotes/)
+
+A browser-based workspace for sketching ideas, writing notes, making graphs, and organizing thoughts across pages.
+
+- Draw with different pen tools, add shapes and text, and move objects around the page.
+- Create graphs from numbers or equations.
+- Start with blank, lined, graph, Cornell, or weekly planner pages.
+- Save boards in your browser and export portable OzooNotes files.
+
+**[Open OzooNotes](https://amstudios6.github.io/ozoonotes/)** · **[Explore the source on GitHub](https://github.com/AMStudios6/ozoonotes)**
+
+---
+
+I’m continuing to improve OzooNotes and learn by building.
